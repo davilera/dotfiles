@@ -105,6 +105,7 @@ alias top="btop"
 alias tree="lsd --group-dirs=first --tree"
 alias vi="nvim"
 alias vim="nvim"
+alias wcp="p2pcopy"
 
 # Git aliases
 [ -f /usr/share/bash-completion/completions/git ] && source /usr/share/bash-completion/completions/git

@@ -84,6 +84,7 @@ cat <<EOD | xargs yay -S --needed --noconfirm
 	bc
 	hunspell-ca
 	mkinitcpio-numlock
+	p2pcopy
 	ttf-dseg
 	zoom
 EOD
