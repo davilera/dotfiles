@@ -280,5 +280,6 @@ subtitle "Customizing Omarchy…"
 omarchy default browser firefox
 omarchy default terminal kitty
 omarchy weather location --set "Barcelona"
+omarchy dock visibility off
 omarchy theme set catppuccin
 omarchy theme bg set /home/david/.dotfiles/backgrounds/lancia-delta.webp
